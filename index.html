@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#243d37">
+  <meta name="description" content="En lille personlig overraskelse til Marie.">
+  <title>En lille overraskelse til dig</title>
+  <style>
+    :root{--green:#243d37;--green2:#38564d;--gold:#c6ad72;--cream:#f6f2e9;--paper:#fffdf8;--ink:#29352f;--muted:#727b73}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}button,input{font:inherit}.hidden{display:none!important}
+    .hero{min-height:100svh;display:grid;place-items:center;padding:36px 20px;position:relative;isolation:isolate;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(18,39,34,.43),rgba(18,39,34,.88)),url('assets/marie-og-hannes.jpeg') center 38%/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:14px;border:1px solid rgba(231,215,174,.42);pointer-events:none;z-index:-1}
+    .hero-inner{width:min(100%,590px);padding:30px 0}.eyebrow{font:600 10px/1.6 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#e4d5ad}.hero h1{font-size:clamp(43px,10vw,76px);font-weight:400;line-height:.99;margin:20px 0}.hero-copy{font-size:18px;line-height:1.7;color:#f2eee5;max-width:470px;margin:0 auto}
+    .card{width:min(100%,390px);margin:34px auto 0;padding:27px 24px 23px;border:1px solid rgba(226,211,169,.7);border-radius:16px;background:rgba(250,248,241,.97);color:var(--ink);box-shadow:0 18px 55px #142c2660}.card label{display:block;font:600 11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}.card input{width:100%;padding:15px 14px;border:1px solid #d5d0c4;border-radius:8px;background:#fff;text-align:center;font:600 18px Arial,sans-serif;letter-spacing:.12em;outline-color:var(--gold)}.btn{width:100%;margin-top:13px;border:0;border-radius:8px;padding:16px;background:var(--green);color:#fff;font:600 12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .2s,transform .2s}.btn:hover{background:var(--green2);transform:translateY(-1px)}.error{min-height:18px;margin:10px 0 0;color:#9b4b3f;font:13px Arial,sans-serif}
+    .reveal{animation:rise .85s ease both}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+    .intro{padding:clamp(76px,11vw,118px) 22px 76px;text-align:center;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 18% 18%,rgba(198,173,114,.22),transparent 34%),radial-gradient(ellipse at 84% 78%,rgba(123,158,139,.22),transparent 36%),linear-gradient(145deg,#203b34 0%,#304d43 48%,#1d352f 100%);color:#f8f3e8}.intro:before,.intro:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(220,199,145,.22);border-radius:50%;width:310px;height:310px;pointer-events:none}.intro:before{left:-190px;top:-145px;box-shadow:0 0 0 22px rgba(220,199,145,.035),0 0 0 46px rgba(220,199,145,.025)}.intro:after{right:-190px;bottom:-180px;box-shadow:0 0 0 22px rgba(220,199,145,.035),0 0 0 46px rgba(220,199,145,.025)}.intro .eyebrow{color:#e1c98e!important}.intro h2{font-size:clamp(35px,7vw,55px);font-weight:400;line-height:1.08;margin:18px auto;max-width:720px;color:#fffaf0}.intro p{max-width:610px;margin:18px auto 0;color:#e5e6dc;font-size:18px;line-height:1.75}.intro .gold-line{width:58px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}.spa-mark{display:inline-flex;align-items:center;gap:10px;margin-bottom:12px;color:#e4d4aa;font:600 10px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase}.spa-mark:before,.spa-mark:after{content:"✧";font-size:15px;color:var(--gold)}
+    .memory-heading{text-align:center;padding:8px 20px 22px;color:var(--green);font-size:24px;font-weight:400}.photos{max-width:1050px;margin:0 auto;padding:0 20px 76px;display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:270px 270px;gap:16px}.photos img{display:block;width:100%;height:100%;object-fit:cover;border-radius:13px}.photos img:first-child{grid-row:span 2;object-position:center 42%}.photos img:nth-child(2){object-position:center 36%}
+    .voucher-wrap{background:var(--green);padding:78px 20px 88px;position:relative;overflow:hidden}.voucher-wrap:before,.voucher-wrap:after{content:"✧";position:absolute;color:#c6ad72;opacity:.24;font-size:180px}.voucher-wrap:before{left:-40px;top:-40px}.voucher-wrap:after{right:-35px;bottom:-75px}.voucher{position:relative;z-index:1;max-width:740px;margin:auto;background:var(--paper);border:1px solid #d4c18d;padding:clamp(30px,7vw,65px);text-align:center;box-shadow:0 20px 60px #10241f66}.voucher:before,.voucher:after{content:'✦';position:absolute;color:var(--gold);font-size:20px;top:18px}.voucher:before{left:20px}.voucher:after{right:20px}.brand{font:600 11px Arial,sans-serif;letter-spacing:.28em;color:var(--green2)}.voucher h2{font-size:clamp(38px,8vw,60px);font-weight:400;color:var(--green);line-height:1.02;margin:22px 0 12px}.sub{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.amount{font-size:40px;color:#a78b4e;margin:27px 0}.voucher-copy{font-size:17px;line-height:1.7;max-width:510px;margin:0 auto}.details{display:flex;justify-content:center;gap:90px;margin-top:35px;padding-top:23px;border-top:1px solid #ddd4c1;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.details strong{display:block;margin-top:8px;color:var(--green);font:600 15px Arial,sans-serif;letter-spacing:0;text-transform:none}.signoff{font-style:italic;color:var(--green);font-size:21px!important;line-height:1.5!important;margin:36px auto 0!important}.foot{text-align:center;padding:27px 20px;color:#d9dfd8;background:#1d332e;font:11px Arial,sans-serif;line-height:1.8}.print-note{margin-top:18px;color:#b9c5bd;font-size:11px}
+    @media(max-width:650px){.hero{background-position:86% 30%;padding-top:58px;padding-bottom:24px}.hero-inner{transform:translateY(34px)}.card{margin-top:68px}.hero:after{inset:9px}.photos{grid-template-columns:1fr;grid-template-rows:auto;padding-bottom:58px}.photos img,.photos img:first-child{height:auto;max-height:470px;aspect-ratio:4/3;grid-row:auto}.details{gap:22px;flex-direction:column}.voucher-wrap{padding:58px 15px 65px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" id="gate">
+      <div class="hero-inner">
+        <div class="eyebrow">En hemmelig lille invitation</div>
+        <h1>Der venter dig<br>en overraskelse</h1>
+        <p class="hero-copy">Nogle gange fortjener man bare et øjeblik, hvor man kan sænke skuldrene og blive forkælet.</p>
+        <form class="card" id="codeForm">
+          <label for="code">Find brevet – og indtast koden her</label>
+          <input id="code" type="password" placeholder="Din personlige kode" autocomplete="off" aria-label="Personlig kode" required>
+          <button class="btn" type="submit">Åbn min gave</button>
+          <div class="error" id="error" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <div id="gift" class="hidden">
+      <section class="intro reveal">
+        <div class="spa-mark">Sydthy Kurbad · Ro · Velvære</div>
+        <div class="eyebrow">Til dig, Marie</div>
+        <h2>Du fortjener tid til<br>bare at være dig.</h2>
+        <div class="gold-line"></div>
+        <p>Midt i hverdagens mange små og store ting fortjener du ro, varme og lidt ekstra forkælelse. Denne lille gave er en invitation til at trække stikket for en stund og lade andre tage sig af dig.</p>
+      </section>
+
+      <h3 class="memory-heading reveal">Alle de små øjeblikke, der betyder så meget</h3>
+      <section class="photos reveal" aria-label="Personlige familiebilleder">
+        <img src="assets/marie-og-hannes.jpeg" alt="Marie og Hannes på tur sammen" loading="lazy">
+        <img src="assets/marie-og-boern.jpeg" alt="Marie sammen med børnene" loading="lazy">
+        <img src="assets/familietid.jpeg" alt="Et hyggeligt familieminde" loading="lazy">
+      </section>
+
+      <section class="voucher-wrap reveal">
+        <article class="voucher">
+          <div class="brand">SYDTHY KURBAD</div>
+          <h2>En stund<br>med forkælelse</h2>
+          <div class="sub">Et gavekort til ro og velvære</div>
+          <div class="amount">250 kr.</div>
+          <p class="voucher-copy">En lille pause til krop og sjæl – med tid til varme, velvære og at lade tankerne falde til ro.</p>
+          <div class="details">
+            <div>Til<strong>Marie Sandbak</strong></div>
+            <div>Fra<strong>Hannes Torngren</strong></div>
+          </div>
+          <p class="signoff">Du fortjener det. Tak for alt det, du er – og alt det, du giver vores lille familie. ❤️</p>
+        </article>
+      </section>
+      <footer class="foot">
+        En kærlig tanke til dig · Sydthy Kurbad<br>
+        Husk at bruge det originale gavekort ved indløsning.
+        <div class="print-note">Den digitale side er en personlig præsentation af gaven – ikke selve indløsningsbeviset.</div>
+      </footer>
+    </div>
+  </main>
+  <script>
+    // DEMO-KODE: Ret denne til den kode, du skriver i det fysiske brev.
+    // Koden er ikke hemmelig/sikker – den ligger i sidens JavaScript.
+    const ACCESS_CODE = 'KURBAD250';
+    const form = document.getElementById('codeForm');
+    const input = document.getElementById('code');
+    const error = document.getElementById('error');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const entered = input.value.trim().toUpperCase();
+      if (entered === ACCESS_CODE) {
+        document.getElementById('gate').classList.add('hidden');
+        document.getElementById('gift').classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        error.textContent = 'Det var ikke den rigtige kode. Prøv igen – måske står den i brevet?';
+        input.focus();
+      }
+    });
+  </script>
+</body>
+</html>
